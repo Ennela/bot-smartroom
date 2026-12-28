@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+*.log
+.env
+# ten va ID Zalo cua nguoi dung
+roles.json
